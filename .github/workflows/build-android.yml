@@ -19,9 +19,10 @@ jobs:
         with:
           node-version: 22
           package-manager-cache: false
-
-      - name: Check source
-        run: npm run validate
+- name: Check indicator tests
+  run: |
+    npm run test:indicators
+    npm run test:references
 
       - name: Install dependencies
         id: lockfile
